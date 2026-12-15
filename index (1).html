@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SASIKARAN K | Printed Circuit Board Designer at Genesis Poweronics</title>
+  <style>
+    :root {
+      --bg-primary: #0b1116;
+      --bg-secondary: #121b22;
+      --bg-card: #16222c;
+      --text-primary: #e6edf3;
+      --text-secondary: #8b949e;
+      --accent-green: #2ea043;
+      --accent-gold: #d29922;
+      --accent-cyan: #58a6ff;
+      --border-color: #263544;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.6;
+    }
+
+    a {
+      color: var(--accent-cyan);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(11, 17, 22, 0.92);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border-color);
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand {
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--text-primary);
+    }
+
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background-color: var(--accent-green);
+      display: inline-block;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.75rem;
+    }
+
+    nav a {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: var(--text-primary);
+      text-decoration: none;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    .hero {
+      padding: 5rem 0 4rem;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .eyebrow {
+      color: var(--accent-green);
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 0.75rem;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+    }
+
+    .hero h2 {
+      font-size: 1.45rem;
+      font-weight: 500;
+      color: var(--accent-cyan);
+      margin-bottom: 1.25rem;
+    }
+
+    .hero p {
+      max-width: 720px;
+      color: var(--text-secondary);
+      font-size: 1.05rem;
+      margin-bottom: 2rem;
+    }
+
+    .cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.75rem 1.4rem;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: all 0.2s;
+    }
+
+    .btn-primary {
+      background-color: var(--accent-green);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background-color: #26893b;
+      text-decoration: none;
+    }
+
+    .btn-outline {
+      background-color: var(--bg-card);
+      color: var(--text-primary);
+      border: 1px solid var(--border-color);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent-cyan);
+      text-decoration: none;
+    }
+
+    section {
+      padding: 4rem 0;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .section-title {
+      font-size: 1.85rem;
+      font-weight: 700;
+      margin-bottom: 0.4rem;
+    }
+
+    .section-subtitle {
+      color: var(--text-secondary);
+      margin-bottom: 2.25rem;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 10px;
+      padding: 1.6rem;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-2px);
+      border-color: #3a5066;
+    }
+
+    .card-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-green);
+      margin-bottom: 0.75rem;
+    }
+
+    .card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 0.65rem;
+      color: var(--text-primary);
+    }
+
+    .card p {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+      margin-bottom: 1.2rem;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .tag {
+      background-color: var(--bg-secondary);
+      color: var(--accent-cyan);
+      border: 1px solid var(--border-color);
+      padding: 0.25rem 0.65rem;
+      border-radius: 5px;
+      font-size: 0.8rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    .edu-item {
+      margin-bottom: 1.5rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .edu-item:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .edu-item h3 {
+      font-size: 1.15rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .edu-meta {
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+    }
+
+    footer {
+      padding: 3rem 0;
+      text-align: center;
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      margin: 1.5rem 0;
+    }
+
+    @media (max-width: 640px) {
+      .hero h1 { font-size: 2.2rem; }
+      header { flex-direction: column; gap: 0.75rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="brand"><span class="brand-dot"></span> SASIKARAN K</div>
+    <nav>
+      <ul>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="eyebrow">Printed Circuit Board Designer at Genesis Poweronics</div>
+      <h1>SASIKARAN K</h1>
+      <h2>Designing Production-Ready Multi-Layer Hardware &amp; Embedded Systems</h2>
+      <p>Specializing in schematic capture, custom component footprint creation, controlled-impedance multi-layer PCB layout, DFM verification, and value-engineered BOM optimization using Altium Designer and KiCad.</p>
+      <div class="cta-group">
+        <a href="#projects" class="btn btn-primary">View 7 LinkedIn Projects</a>
+        <a href="https://github.com/sksasi1435" target="_blank" rel="noopener" class="btn btn-outline">GitHub Profile</a>
+        <a href="https://www.linkedin.com/in/sasikarank/" target="_blank" rel="noopener" class="btn btn-outline">LinkedIn</a>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2 class="section-title">Technical Stack &amp; Capabilities</h2>
+      <p class="section-subtitle">End-to-end hardware development from component engineering to fabrication release.</p>
+      <div class="grid-2">
+        <div class="card">
+          <h3>EDA &amp; Layout Tools</h3>
+          <p>Altium Designer &bull; KiCad v10 &bull; OrCAD Capture &bull; Custom Footprints</p>
+        </div>
+        <div class="card">
+          <h3>High-Speed &amp; RF Layout</h3>
+          <p>Multi-Layer Stackups (4L&ndash;6L) &bull; 50&Omega; / 90&Omega; / 120&Omega; Impedance &bull; Length Matching &bull; RF Routing</p>
+        </div>
+        <div class="card">
+          <h3>Protocols &amp; Power</h3>
+          <p>UART / SPI / I2C / USB &bull; DC-DC Boost &amp; Linear Regulators &bull; Li-Po Battery Charging</p>
+        </div>
+        <div class="card">
+          <h3>Manufacturing &amp; Test</h3>
+          <p>DRC / DFM Verification &bull; Gerber &amp; NC Drill &bull; BOM Sourcing &bull; Oscilloscope Debugging</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7 LinkedIn Portfolio Projects -->
+    <section id="projects">
+      <h2 class="section-title">PCB &amp; Hardware Projects</h2>
+      <p class="section-subtitle">Featured hardware and PCB engineering projects published on LinkedIn.</p>
+      <div class="grid-2">
+
+        <div class="card">
+          <div class="card-meta">
+            <span>6-Layer High-Density</span>
+            <span>Altium Designer</span>
+          </div>
+          <h3>Custom BeagleBone Black Rev C.3 PCB Design</h3>
+          <p>High-density 6-layer single-board computer PCB layout recreated in Altium Designer based on the TI AM3358 processor, featuring DDR3 memory routing, BGA fanout, PMIC power distribution, and controlled impedance.</p>
+          <div class="tags">
+            <span class="tag">6-Layer Stackup</span>
+            <span class="tag">DDR3 Routing</span>
+            <span class="tag">TI AM3358</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-meta">
+            <span>Embedded IoT</span>
+            <span>Schematic &amp; Layout</span>
+          </div>
+          <h3>ESP32 DevKit V1</h3>
+          <p>Custom Wi-Fi and Bluetooth development board featuring complete schematic capture, multi-layer PCB layout, DRC verification, USB-to-UART programming bridge, LDO regulation, and RF antenna keep-out compliance.</p>
+          <div class="tags">
+            <span class="tag">ESP32</span>
+            <span class="tag">RF Keep-Out</span>
+            <span class="tag">DRC Verified</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-meta">
+            <span>Embedded Systems</span>
+            <span>Hardware &amp; Firmware</span>
+          </div>
+          <h3>PIC16F877A Based Development PCB Design</h3>
+          <p>Versatile 8-bit microcontroller development board integrating ICSP programming header, regulated 5V power rail, crystal oscillator layout, and onboard interfaces for 16x2 LCD, matrix keypad, and UART communication.</p>
+          <div class="tags">
+            <span class="tag">PIC16F877A</span>
+            <span class="tag">Embedded C</span>
+            <span class="tag">UART / LCD</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-meta">
+            <span>Power Management</span>
+            <span>Battery Protection</span>
+          </div>
+          <h3>Li-Po Battery Charging Circuit</h3>
+          <p>Compact lithium-polymer single-cell battery charging and protection PCB designed around the TP4056 controller IC with thermal regulation, charge status LEDs, and overcharge/over-discharge protection.</p>
+          <div class="tags">
+            <span class="tag">TP4056</span>
+            <span class="tag">Li-Po Charging</span>
+            <span class="tag">Circuit Protection</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-meta">
+            <span>AgriTech &amp; Embedded</span>
+            <span>Sensors &amp; Raspberry Pi</span>
+          </div>
+          <h3>Early Crop Disease Prediction using Bio-Signals</h3>
+          <p>Intelligent agricultural monitoring system combining plant bio-signal sensing, image-based leaf analysis, and Raspberry Pi edge processing for early detection of crop diseases.</p>
+          <div class="tags">
+            <span class="tag">Raspberry Pi</span>
+            <span class="tag">Bio-Signals</span>
+            <span class="tag">Sensor Interfacing</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-meta">
+            <span>DC-DC Power</span>
+            <span>KiCad</span>
+          </div>
+          <h3>3.3V to 5V Boost Converter</h3>
+          <p>Step-up switching DC-DC power converter PCB designed in KiCad, focusing on boost regulator IC selection, power inductor sizing, low-ripple output filtering, and tight switching-loop layout.</p>
+          <div class="tags">
+            <span class="tag">Boost Converter</span>
+            <span class="tag">KiCad</span>
+            <span class="tag">Power Electronics</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-meta">
+            <span>Analog &amp; Sensor</span>
+            <span>Altium Designer</span>
+          </div>
+          <h3>IR Sensor Module PCB Design</h3>
+          <p>Infrared proximity and obstacle detection sensor module featuring complete schematic capture, compact single/double-sided PCB routing, sensitivity trimmer, and 3D mechanical visualization in Altium Designer.</p>
+          <div class="tags">
+            <span class="tag">IR Sensor</span>
+            <span class="tag">Altium 3D</span>
+            <span class="tag">Compact Layout</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="education">
+      <h2 class="section-title">Education</h2>
+      <p class="section-subtitle">Academic qualifications and foundation in electronics &amp; engineering.</p>
+      <div class="card">
+        <div class="edu-item">
+          <h3>The Kavery Engineering College</h3>
+          <p class="edu-meta">B.E, Electronics and Communication &bull; Jul 2022 &ndash; Apr 2026 &bull; Grade: A</p>
+          <p class="edu-meta">Skills: KiCAD, Python (Programming Language) &bull; Activities: Classic Physique</p>
+        </div>
+        <div class="edu-item">
+          <h3>Government Higher Secondary School</h3>
+          <p class="edu-meta">High School, Mathematical Biology &bull; 2021 &ndash; 2022</p>
+        </div>
+        <div class="edu-item">
+          <h3>Government High School</h3>
+          <p class="edu-meta">High School &bull; 2016 &ndash; 2020</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 class="section-title">Connect &amp; Review Design Files</h2>
+      <p class="section-subtitle">Explore schematics, PCB layouts, and Gerber releases on GitHub or connect on LinkedIn.</p>
+      <div class="cta-group">
+        <a href="https://github.com/sksasi1435" target="_blank" rel="noopener" class="btn btn-primary">GitHub (@sksasi1435)</a>
+        <a href="https://www.linkedin.com/in/sasikarank/" target="_blank" rel="noopener" class="btn btn-outline">LinkedIn (@sasikarank)</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 SASIKARAN K &mdash; Printed Circuit Board Designer at Genesis Poweronics</p>
+    </div>
+  </footer>
+
+</body>
+</html>
